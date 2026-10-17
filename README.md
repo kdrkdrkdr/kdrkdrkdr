@@ -26,7 +26,7 @@ I optimize AI models — LLM · TTS · ASR · voice conversion · speech enhance
 
 - **Neosapience** *(Seoul, South Korea)* — AI Research Division *(Oct 2026 – Present)*
   Speech AI Engineer — large-scale speech data processing pipelines and model inference for ASR/TTS.
-- **Shenzhen Flysounds Medical Technology** *(Shenzhen, China, Remote)* — Freelance *(Aug 2026 – )*
+- **Shenzhen Flysounds Medical Technology** *(Shenzhen, China, Remote)* — On-Device Inference Engineer, Contract *(Aug 2026 – )*
   Inference optimization and C kernel development for on-device AI models.
 - **NC AI** *(Seongnam, South Korea)* — Data Engineering Team *(May 2026 – Aug 2026)*
   LLM inference optimization & serving — MoE quantization (W8A16), speculative decoding for a data-generation pipeline, and a distributed vLLM serving gateway in Go.

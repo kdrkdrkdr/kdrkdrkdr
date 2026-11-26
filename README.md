@@ -12,6 +12,10 @@ I optimize AI models — LLM · TTS · ASR · voice conversion · speech enhance
 
 **Preprints**
 
+- **UMAI: UM Aware Inference with a Frozen Qwen3-ASR**
+  **Gyeongmin Kim.** arXiv:2611.34256, Nov 2026.
+  [[arXiv]](https://arxiv.org/abs/2611.34256) [[code]](https://github.com/kdrkdrkdr/umai)
+
 - **faster-enhancer.c: A Dependency-Free int8 Runtime for Streaming Speech Enhancement on Commodity CPUs**
   **Gyeongmin Kim.** arXiv:2607.25350, Jul 2026.
   [[arXiv]](https://arxiv.org/abs/2607.25350) [[code]](https://github.com/kdrkdrkdr/faster-enhancer.c)
